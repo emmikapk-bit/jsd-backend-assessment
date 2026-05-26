@@ -1,0 +1,36 @@
+### Products
+
+### Read all Products
+GET http://localhost:3000/products
+
+### Read all Products and filter by name
+GET http://localhost:3000/products?name=matcha
+
+### Read all Products and sort by price ascending
+GET http://localhost:3000/products?sort=asc
+
+### Read Product id
+GET http://localhost:3000/products/3
+
+### Create test a new Product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "Donut Oreo",
+  "price": 15,
+  "quantity": 5
+}
+
+### Update Product
+PUT http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+  "name": "Donut Chocolate Premium",
+  "price": 45,
+  "quantity": 3
+}
+
+### delete Product
+DELETE http://localhost:3000/products/4
