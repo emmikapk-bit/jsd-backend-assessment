@@ -4,6 +4,7 @@
 
 **Loom Video (must be set to public — anyone with the link):**
 [paste your Loom video URL here]
+https://www.loom.com/share/5e4f6ef502cd40898d20997be97d86c2
 
 ---
 

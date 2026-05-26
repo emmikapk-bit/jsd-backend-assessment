@@ -68,9 +68,12 @@ router.post("/", (req, res) => {
   if (errorMessage) {
     return res.status(400).json({ message: errorMessage });
   }
+  const nextId = String(
+    (products.reduce((max, p) => Math.max(max, Number(p.id)), 0) || 0) + 1,
+  );
 
   const newProduct = {
-    id: String(Date.now()),
+    id: nextId,
     name,
     price,
     quantity: quantity ?? 0,
